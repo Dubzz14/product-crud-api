@@ -1,0 +1,11 @@
+{
+  "name": "ts_assignment",
+  "version": "1.0.0",
+  "description": "TS Academy CRUD assignment",
+  "main": "index.js",
+  "scripts": { "start": "node index.js" },
+  "keywords": ["TS", "Backend"],
+  "author": "Chidubem Ezeh",
+  "license": "ISC",
+  "dependencies": { "express": "^5.1.0" }
+}
